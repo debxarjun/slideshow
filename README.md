@@ -24,6 +24,7 @@ PDF pages, PowerPoint slide XML and images, and annotations are processed in the
 
 - Open palm: next slide
 - Closed fist: previous slide
+- Two fingers raised: draw while the gesture is held
 - Point with your index finger: laser pointer
 - Arrow keys and Space: navigate
 - `1`–`5`: select a toolbar tool
